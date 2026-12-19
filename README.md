@@ -28,9 +28,18 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 ![Java](https://img.shields.io/badge/-JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **AI / ML**
-`Generative AI` · `LLMs` · `RAG` · `Agentic AI` · `AI Agents` · `Multi-Agent Systems` · `Embeddings`
+![Generative AI](https://img.shields.io/badge/-GENERATIVE%20AI-7C3AED?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/-LLMS-4F46E5?style=for-the-badge)
+![RAG](https://img.shields.io/badge/-RAG-0EA5E9?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/-AGENTIC%20AI-10B981?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/-AI%20AGENTS-0D9488?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/-MULTI--AGENT%20SYSTEMS-D97706?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/-EMBEDDINGS-DB2777?style=for-the-badge)
 
-`NLP` · `Transformer Fine-tuning` · `Text Classification` · `Model Evaluation`
+![NLP](https://img.shields.io/badge/-NLP-DC2626?style=for-the-badge)
+![Transformer Fine-tuning](https://img.shields.io/badge/-TRANSFORMER%20FINE--TUNING-EA580C?style=for-the-badge)
+![Text Classification](https://img.shields.io/badge/-TEXT%20CLASSIFICATION-65A30D?style=for-the-badge)
+![Model Evaluation](https://img.shields.io/badge/-MODEL%20EVALUATION-2563EB?style=for-the-badge)
 
 **Frameworks & Technologies**
 
