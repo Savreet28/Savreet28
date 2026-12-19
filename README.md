@@ -11,8 +11,8 @@ I'm currently looking for a **6-month internship** and **full-time opportunities
 I enjoy building practical AI applications, from RAG pipelines to AI agents and multi-agent systems, and shipping them with clean APIs and simple, usable interfaces.
 
 - 🎓 B.Tech CSE · 2023 – 2027
-- 🤖 Interested in: Generative AI · LLMs · RAG · AI Agents · Multi-Agent Systems · Machine Learning · 
-- 🔨 I like building: APIs with FastAPI and React frontends on top of LLMs
+- 🤖 Interested in: Generative AI · LLMs · RAG · AI Agents · Multi-Agent Systems · Machine Learning · NLP
+- 🔨 I like building: APIs with FastAPI and React frontends on top of LLMs, and fine-tuned ML models shipped as live web apps
 - 🎯 Open to: **6-month internship** and **full-time AI roles**
 - 📫 Reach me: ksavreet28@gmail.com 
 
@@ -29,7 +29,7 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 
 **AI / ML**
 
-`Generative AI` · `LLMs` · `RAG` · `Agentic AI` · `AI Agents` · `Multi-Agent Systems` · `Embeddings` · `NLP`
+`Generative AI` · `LLMs` · `RAG` · `Agentic AI` · `AI Agents` · `Multi-Agent Systems` · `Embeddings` · `NLP` · `Transformer Fine-tuning` · `Text Classification` · `Model Evaluation`
 
 **Frameworks & Technologies**
 
@@ -38,6 +38,11 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 ![Tailwind CSS](https://img.shields.io/badge/-TAILWIND%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/-PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/-REST%20APIS-02569B?style=for-the-badge&logo=postman&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/-SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/-PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Tools**
 
@@ -51,7 +56,7 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 ## 📂 Featured Projects
 
 - 🔹 [FinLens AI](https://github.com/Savreet28/FinLens-AI) · [Live demo](https://fin-lens-ai.vercel.app) 
-- 🔷 [TicketSense AI](https://github.com/Savreet28/TicketSense-AI) · [Live demo](https://ticketsense-triage.streamlit.app)
+- 🔹 [TicketSense AI](https://github.com/Savreet28/TicketSense-AI) · [Live demo](https://ticketsense-triage.streamlit.app)
 - 🔹 [Career Engine](https://github.com/Savreet28/career-engine) · [Live demo](https://career-engine-iota.vercel.app) 
 
 ---
@@ -66,17 +71,3 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 
 
 
-<!--
-**Savreet28/Savreet28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
