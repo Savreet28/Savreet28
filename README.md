@@ -28,8 +28,9 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 ![Java](https://img.shields.io/badge/-JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **AI / ML**
+`Generative AI` · `LLMs` · `RAG` · `Agentic AI` · `AI Agents` · `Multi-Agent Systems` · `Embeddings`
 
-`Generative AI` · `LLMs` · `RAG` · `Agentic AI` · `AI Agents` · `Multi-Agent Systems` · `Embeddings` · `NLP` · `Transformer Fine-tuning` · `Text Classification` · `Model Evaluation`
+`NLP` · `Transformer Fine-tuning` · `Text Classification` · `Model Evaluation`
 
 **Frameworks & Technologies**
 
