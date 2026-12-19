@@ -28,6 +28,7 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 ![Java](https://img.shields.io/badge/-JAVA-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **AI / ML**
+
 ![Generative AI](https://img.shields.io/badge/-GENERATIVE%20AI-7C3AED?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/-LLMS-4F46E5?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/-RAG-0EA5E9?style=for-the-badge)
