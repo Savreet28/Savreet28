@@ -50,9 +50,9 @@ I enjoy building practical AI applications, from RAG pipelines to AI agents and 
 
 ## 📂 Featured Projects
 
-- 🔹 [FinLens AI](https://github.com/Savreet28/FinLens-AI)
-- 🔹 [SkillTrend AI](https://github.com/Savreet28/SkillTrend-AI)
-- 🔹 [Career Engine](https://github.com/Savreet28/career-engine)
+- 🔹 [FinLens AI](https://github.com/Savreet28/FinLens-AI) · [Live demo](https://fin-lens-ai.vercel.app) 
+- 🔷 [TicketSense AI](https://github.com/Savreet28/TicketSense-AI) · [Live demo](https://ticketsense-triage.streamlit.app)
+- 🔹 [Career Engine](https://github.com/Savreet28/career-engine) · [Live demo](https://career-engine-iota.vercel.app) 
 
 ---
 
